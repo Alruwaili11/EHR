@@ -27,8 +27,26 @@ security, accessibility, operations, and regulatory review before production use
 | 1. Architecture and NFRs | Specified | Architecture review |
 | 2. Database and identity | Foundation migration drafted | Schema/data review |
 | 3. Security and permissions | Specified | Privacy/security review |
-| 4. Module build specifications | Specified | Clinical/module-owner review |
-| 5. Validation and go-live | Specified | Cutover/go-live governance |
+| 4A. Foundation and identity integrity | Migration and test drafted | Clinical/privacy/security review |
+| 4B. Clinical core | Migration and test drafted | Clinical safety/CDS review |
+| 4C. Nursing care delivery | Migration and test drafted | Nursing safety/MAR review |
+| 4D. Specialty and ancillary modules | Migration and test drafted | Specialty/Part 2/privacy review |
+| 4E. Scheduling | Migration and test drafted | Scheduling/access review |
+| 4F. CPOE and diagnostics | Migration and test drafted | Lab/radiology/closed-loop review |
+| 4G. Transitions of care | Migration and test drafted | Clinical transition/SDOH review |
+| 4H. Billing and revenue cycle | Migration and test drafted | Billing/payer/compliance review |
+| 4I. Patient portal | Migration and test drafted | Patient access/privacy/accessibility review |
+| 4J. Interoperability | Migration and test drafted | Standards/conformance/information-blocking review |
+| 4K. Security, privacy and compliance operations | Migration and test drafted | Security/privacy/legal review |
+| 4L. Clinical safety and AI governance | Migration and test drafted | Clinical safety/regulatory/AI review |
+| 4M. Workforce, supply chain and facilities | Migration and test drafted | Workforce/operations/supply review |
+| 4N. Analytics and quality | Migration and test drafted | Quality/privacy/statistics review |
+| 4O. Resilience and mobile | Migration and test drafted | Operations/BCP/security review |
+| 4P. Data lifecycle | Migration and test drafted | Records/legal/privacy review |
+| 4Q. Implementation governance | Migration and test drafted | Governance/change-management review |
+| 4R. Validation and testing | Migration and test drafted | Clinical/technical/validation review |
+| 4S. Non-functional requirements | Migration and test drafted | Operations/security/accessibility review |
+| 5. Validation and go-live | Integration/migration/go-live plan specified | Cutover/go-live governance |
 | 6. Reference gap analysis | Preliminary public-source assessment | Source/build/code review |
 
 ## Scope assumptions
