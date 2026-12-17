@@ -46,6 +46,11 @@ security, accessibility, operations, and regulatory review before production use
 | 4Q. Implementation governance | Migration and test drafted | Governance/change-management review |
 | 4R. Validation and testing | Migration and test drafted | Clinical/technical/validation review |
 | 4S. Non-functional requirements | Migration and test drafted | Operations/security/accessibility review |
+| 4T. Drug reference catalog | Migration and test implemented | Pharmacy/terminology/licensing review |
+| 4U. Medication safety rules | Migration and test implemented | Pharmacy/clinical-safety/regulatory review |
+| 4V. Virtual hospital simulation | Migration and test implemented | Nursing/clinical-safety/education review |
+| 4W. Medicinal plant reference | Migration and test implemented | Botanical/pharmacy/privacy/licensing review |
+| 4X. NANDA/NIC/NOC catalog | Migration and test implemented | Nursing/taxonomy/licensing review |
 | 5. Validation and go-live | Integration/migration/go-live plan specified | Cutover/go-live governance |
 | 6. Reference gap analysis | Preliminary public-source assessment | Source/build/code review |
 

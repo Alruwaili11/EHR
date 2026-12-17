@@ -41,3 +41,13 @@ db-test:
 		-f /tests/013_resilience_lifecycle_test.sql
 	docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U ehr -d ehr \
 		-f /tests/014_governance_validation_nfr_test.sql
+	docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U ehr -d ehr \
+		-f /tests/015_drug_reference_catalog_test.sql
+	docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U ehr -d ehr \
+		-f /tests/016_medication_safety_rules_test.sql
+	docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U ehr -d ehr \
+		-f /tests/017_virtual_hospital_simulation_test.sql
+	docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U ehr -d ehr \
+		-f /tests/018_medicinal_plant_reference_test.sql
+	docker compose exec -T postgres psql -v ON_ERROR_STOP=1 -U ehr -d ehr \
+		-f /tests/019_nanda_nic_noc_catalog_test.sql
